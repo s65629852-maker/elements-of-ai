@@ -2,27 +2,27 @@
 
 ## Summary
 
-This repository contains my work and exercises completed as part of the Elements of AI – Building AI course.
+This repository contains my project for the Elements of AI – Building AI course.
 
 ## Background
 
-Describe your AI idea and why it is useful.
+This project explores an AI idea developed during the Elements of AI course.
 
 ## How is it used?
 
-Explain who would use it and how it works.
+The idea can be used to solve real-world problems by applying artificial intelligence techniques.
 
 ## Data sources and AI methods
 
-Describe the data sources and AI techniques your idea would use.
+The project uses publicly available data and basic AI methods introduced in the course.
 
 ## Challenges
 
-Mention the limitations or challenges of your idea.
+The project may require more data and testing to improve its accuracy.
 
 ## What next?
 
-Explain how the project could be improved in the future.
+Future work includes improving the model and adding more features.
 
 ## Acknowledgments
 
